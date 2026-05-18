@@ -1,0 +1,124 @@
+.menuButtons {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.menuButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menuButton button {
+    border: none;
+    background: none;
+    color: #002033;
+    font: inherit;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.primaryButton {
+    border-radius: 8px;
+    padding: 12px 24px;
+    border: none;
+    background: #0078d2;
+    color: #fff;
+    cursor: pointer;
+}
+
+.secondaryButton {
+    border-radius: 4px;
+    background: rgba(0, 66, 105, 0.07);
+    border: none;
+    color: #002033;
+    cursor: pointer;
+    padding: 10px 16px;
+}
+
+.lightButton {
+    border-radius: 4px;
+    border: none;
+    background: rgba(0, 66, 105, 0.07);
+    color: #002033;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.selectedButton {
+    width: 100%;
+    margin-top: 16px;
+    border: 1px solid #0078d2;
+    border-radius: 8px;
+    padding: 10px 16px;
+    background: #fff;
+    color: #0078d2;
+    cursor: pointer;
+}
+
+.blueButton {
+    width: 100%;
+    margin-top: 16px;
+    border-radius: 8px;
+    padding: 10px 16px;
+    background: #0078d2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.littralySelectedButton,
+.notSelectedButton {
+    border-radius: 4px;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.littralySelectedButton {
+    background: rgba(0, 66, 105, 0.07);
+    color: #002033;
+}
+
+.notSelectedButton {
+    background: #fff;
+    color: #002033;
+    border: 1px solid rgba(0, 66, 105, 0.15);
+}
+
+/* Hover: менять цвет при наведении */
+.primaryButton:hover {
+    background: #005a9e;
+}
+
+.secondaryButton:hover {
+    background: rgba(0, 66, 105, 0.14);
+}
+
+.lightButton:hover {
+    background: rgba(0, 66, 105, 0.14);
+}
+
+.selectedButton:hover {
+    background: #f5fbff;
+    color: #005a9e;
+    border-color: #005a9e;
+}
+
+.blueButton:hover {
+    background: #005a9e;
+}
+
+.littralySelectedButton:hover {
+    background: rgba(0, 66, 105, 0.14);
+}
+
+.notSelectedButton:hover {
+    background: rgba(0, 66, 105, 0.05);
+    border-color: rgba(0, 66, 105, 0.28);
+}

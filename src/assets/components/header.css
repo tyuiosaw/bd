@@ -1,0 +1,13 @@
+.header {
+    font-size: 12px;
+    background: #fff;
+    box-shadow: 0 1px 0 rgba(0, 65, 102, 0.1);
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
